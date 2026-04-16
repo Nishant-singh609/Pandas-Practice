@@ -1,0 +1,321 @@
+Student_ID,Name,Marks,Department,Phone,Email
+0.0,Brian Spencer,65,CS,+1-750-960-0023,
+1.0,Laurie Thomas,absent,IT,488-239-0346x28399,
+,Karen Joseph,absent,,+1-804-254-2895x87268,xcampbell@example.org
+,Michelle Zavala,12,EC,001-247-927-6093x13860,wrong@
+,Madison Vasquez,absent,EC,,wrong@
+5.0,John Farrell,30,,,naguirre@example.net
+6.0,Sarah King,13,IT,589.605.2179x11401,wrong@
+,Kyle White,78,,,martinmelissa@example.net
+,,,EC,+1-401-254-0585x465,
+,Justin Martinez,,,,murphyteresa@example.net
+10.0,Aaron Garza,52,EC,(640)201-2907,wrong@
+11.0,Brandon Taylor,71,,,wrong@
+12.0,Jenna Cummings,38,IT,,
+13.0,,,,12345,wrong@
+,Alexander Rose,absent,CS,976-791-4237,
+,Ryan Walters,53,EC,213-341-8649,karen35@example.net
+16.0,Martin Lee,90,CS,787-364-2662,jerrysandoval@example.com
+17.0,,absent,CS,7258526059,wrong@
+18.0,David Cummings,absent,EC,12345,wrong@
+19.0,Matthew Miller,,CS,12345,wrong@
+20.0,Tyler Bishop,,,+1-302-832-3208,wrong@
+,Matthew Lopez,,,001-553-279-4409,
+22.0,,46,CS,12345,gwong@example.com
+23.0,Fernando Hall,13,EC,12345,mollyvillanueva@example.org
+,,absent,,12345,jessicahubbard@example.net
+25.0,Gary Owen,38,CS,,bellmorgan@example.net
+,Bradley Rhodes,,IT,415.610.3291,natalie80@example.com
+27.0,Deborah Carpenter,absent,EC,001-245-967-6981,
+28.0,Joshua Gonzalez,,IT,12345,
+29.0,,,IT,12345,wrong@
+30.0,James Robinson,0,,12345,wrong@
+,Charles Turner,68,,(686)406-4566x3046,rebecca83@example.com
+32.0,Tamara Anderson,absent,EC,+1-288-269-6668x543,
+,Robert Cole,,CS,12345,
+34.0,Jamie Mcdonald,,IT,(217)452-8294x97625,wrong@
+35.0,Jacqueline Marsh,absent,,(512)203-5271,wrong@
+36.0,Darrell Calhoun,,,,
+37.0,David Jenkins,,IT,12345,
+,Mrs. Emily Davis,absent,CS,12345,
+,Amanda Rivera,absent,,12345,greenealan@example.org
+40.0,Kathy Pierce,absent,,,wrong@
+41.0,Angela Miranda,absent,,,westsarah@example.net
+42.0,Rachel Peters,,,12345,wrong@
+43.0,Chase Bell,,CS,12345,
+44.0,Carol Tucker,absent,IT,001-979-242-2836x287,wrong@
+45.0,Alexis Brown,absent,,12345,pjones@example.com
+46.0,Terri Phillips,absent,,+1-446-941-2816,wrong@
+47.0,Laura Duarte,absent,CS,,wrong@
+,Sara Wright,,,(537)916-5003x7861,wrong@
+49.0,Mary Baker,8,IT,12345,wrong@
+,Carl Love,absent,CS,835.273.8519,wrong@
+,Kevin Washington,absent,IT,,wrong@
+52.0,Ashley Lam,,IT,001-265-422-5886,wrong@
+53.0,Travis Gonzalez,absent,,,john88@example.net
+54.0,Cathy Anderson,99,,,mmaldonado@example.net
+55.0,Amanda Adams,,CS,(921)637-2661,
+,Dawn Jones,99,IT,12345,wrong@
+57.0,Sharon Fleming,absent,EC,12345,uandrews@example.com
+58.0,Michael Lowery,,IT,12345,
+59.0,Joseph Murphy,16,,,wrong@
+60.0,Samantha Black,41,CS,(873)826-7740,robert97@example.com
+,,,IT,,wrong@
+62.0,,,EC,,meyerjordan@example.net
+63.0,,98,CS,12345,jgreen@example.net
+64.0,Theresa Burke,5,,+1-646-225-3448x576,
+65.0,Melissa Compton,,EC,,michellemacdonald@example.net
+66.0,Jose Owens,,,(363)982-3376x30464,holly13@example.net
+,Charles Ayala,absent,,619.896.0962x3440,guzmanmichael@example.com
+,Samantha Allen,absent,CS,,wrong@
+,,,EC,540-390-2405x1548,allenamanda@example.com
+70.0,Makayla Meza,,IT,,kellylucas@example.org
+,Frank Martin,absent,,,wrong@
+72.0,Michael Garcia,,,12345,wrong@
+,Christy Garcia,absent,,3659674489,jeffreywilliams@example.net
+74.0,Vickie Patrick,absent,IT,754.886.5722x678,imiles@example.com
+75.0,,39,,+1-742-803-5511x2671,wrong@
+,Margaret Simpson,,IT,001-690-884-4461x7466,
+77.0,Timothy Hanson,67,,,
+78.0,Steven Mueller,absent,EC,250-842-7734x21860,watkinsjason@example.com
+79.0,Jennifer Brock,18,IT,12345,wrong@
+80.0,Jenny Mitchell,65,,001-678-519-7643x761,
+81.0,Jonathan Long,,,(389)457-3726,
+,Jacob Rice,32,CS,,wrong@
+83.0,David Owens,100,CS,627-444-1912x78919,
+84.0,Denise Moore,,CS,+1-359-337-4876,agoodwin@example.com
+85.0,Amy Carter,absent,IT,,rtorres@example.net
+86.0,Eddie Ford,,EC,876.589.1800x156,rebeccawong@example.org
+87.0,William Steele,82,,12345,mmatthews@example.net
+88.0,,absent,IT,771.645.7391x66914,wrong@
+89.0,Emily Burgess,absent,,+1-852-754-4293x446,wrong@
+90.0,Terri Hernandez,absent,,402-618-0000,
+91.0,,,,419-560-6349,wrong@
+92.0,Jesus Green,absent,CS,001-814-552-5816x7961,larry39@example.com
+93.0,Philip Wood,,,569-455-3130,wrong@
+94.0,,96,CS,,wrong@
+,Anthony Moody,,IT,328.362.1213x227,wrong@
+96.0,Donald Villarreal,,,001-356-830-3872x2733,wrong@
+,Robert Parks,absent,CS,589-538-6622x409,wrong@
+,Hector Miller,,,12345,
+99.0,William Smith,,,413.911.5912x8468,
+100.0,Deborah Schmitt,,,896.495.7525x846,wrong@
+101.0,Kendra Mckinney,,EC,,
+,Donna Parker,absent,EC,001-940-545-9316x971,wrong@
+103.0,Timothy James DDS,,EC,(751)201-3993x90641,wrong@
+,,absent,,,
+,Robert Dawson,94,CS,12345,wrong@
+,Lori Lucero,16,IT,(458)394-1254x75973,campbelljason@example.com
+107.0,Jennifer Fisher,absent,IT,12345,
+108.0,Kenneth Morton,,,259.223.6112x60212,josephanderson@example.org
+109.0,Ian Peterson,59,,8632294833,wrong@
+,Emily Miller,absent,IT,12345,morrisjessica@example.com
+111.0,,,IT,,smithalyssa@example.com
+,Jonathan Wilson,absent,CS,,pearsonjane@example.org
+113.0,Jason Pearson,,EC,12345,wrong@
+114.0,Barbara Montgomery,45,IT,12345,wrong@
+,Antonio Cabrera,37,CS,12345,ramseykim@example.com
+116.0,,absent,,779-868-2576x626,wrong@
+117.0,Cynthia Wilson,,,12345,bharris@example.com
+,Debra Cannon,15,EC,12345,wrong@
+119.0,David Hall,,EC,12345,
+120.0,Carlos Patton,,EC,2495782057,
+121.0,Timothy Middleton,absent,EC,,
+,Patrick Owen,absent,IT,12345,
+123.0,Joshua Coleman,,IT,12345,
+124.0,Grant Green,100,EC,,
+125.0,Amber Young,,CS,,
+126.0,,,IT,,albert98@example.com
+,Angel Wagner,absent,,001-318-221-7644,debrabenjamin@example.org
+128.0,Joshua Frank,85,CS,12345,
+,Tiffany Wade,absent,IT,,
+,Scott Chandler,absent,EC,12345,kmathis@example.org
+131.0,Timothy Smith,50,IT,,marilyntran@example.net
+132.0,,,CS,12345,qnielsen@example.org
+133.0,Adam Randolph,41,EC,,wrong@
+134.0,Meagan Mercer,absent,,12345,tylerandrew@example.net
+,Aaron Garza,1,,12345,
+136.0,Christopher Jones,77,,+1-404-222-4261x493,
+137.0,Richard Hutchinson,43,,909.412.9831,arodriguez@example.net
+138.0,Abigail Gomez,91,IT,497.955.7126,
+139.0,Dawn Armstrong,88,,238-389-4695x75909,wrong@
+140.0,Tara Cruz,82,,12345,
+141.0,Christine Barr,absent,EC,12345,matthewsveronica@example.org
+,Ashley Clark,,IT,001-270-884-6833,
+,Jessica Salinas,absent,EC,12345,wrong@
+144.0,Ruth Rodriguez,39,CS,9982791726,karenorr@example.org
+145.0,Eric Livingston,,CS,12345,youngjared@example.org
+,Christopher Ramos,95,IT,12345,jacobkelly@example.net
+,David Montoya,,CS,12345,wrong@
+148.0,David Rodriguez,87,CS,001-648-939-4142,
+,Lawrence Reynolds,absent,EC,12345,gabrielwright@example.org
+150.0,Melissa Stewart,33,EC,,
+151.0,Nancy Morrison,57,CS,899.804.4118,wrong@
+152.0,Heather Black,absent,,,
+153.0,Jonathan Taylor,absent,CS,001-385-432-1125,
+,Kerry Ray,absent,CS,+1-289-307-8151x49198,wrong@
+,Michael Williams,,,,
+156.0,Lisa White,absent,IT,,
+157.0,Gary Lopez,absent,,12345,wrong@
+,Erin Johnson DDS,60,CS,12345,
+159.0,Daniel Burns,17,IT,12345,wrong@
+160.0,,absent,,12345,cartersara@example.org
+,Carol Williamson,28,CS,12345,wrong@
+,Mark Sampson,,,,drobinson@example.net
+163.0,Amy Brewer,,CS,(909)534-8225,
+,Sydney Wallace,6,,,
+165.0,Megan Chen,absent,,12345,
+166.0,Charles Richards,,,12345,wrong@
+167.0,Christy Campos,3,CS,,wrong@
+168.0,William Cruz,absent,IT,12345,wrong@
+,Travis Davis,absent,CS,,wrong@
+170.0,,,,592-335-2601x4944,anita84@example.org
+171.0,Todd Baker,absent,IT,,eboone@example.com
+,Amy Murphy,absent,IT,609.499.4094,danielle25@example.net
+173.0,Dr. Ashley Gutierrez,absent,,,wrong@
+,Raymond Campbell DVM,29,CS,,wrong@
+175.0,,,CS,+1-367-687-3622,wrong@
+176.0,Laura Hodge,absent,,12345,
+177.0,Lauren Boyd,absent,,+1-428-475-6787x0493,wrong@
+178.0,Brendan Deleon DDS,,,12345,wrong@
+,Jennifer Proctor,100,,,wrong@
+,Michael Thompson,,EC,(781)612-0087,wrong@
+181.0,Jessica Graham,absent,IT,907.200.5259,
+,Jamie Crane,,IT,,
+183.0,Kathleen Ramirez,absent,,,
+184.0,Patrick Jimenez,89,,710-689-3736,
+185.0,James Weiss,absent,,,
+186.0,Joseph Dixon,86,CS,+1-524-370-7059x181,wrong@
+187.0,Charles Davis,,,(300)226-1924,washingtonkristopher@example.net
+,Karen Lewis,15,CS,,thomas90@example.com
+189.0,Jason Smith,,CS,,mreynolds@example.com
+190.0,,absent,,12345,
+191.0,Christine Peterson,,,,wrong@
+192.0,Jennifer Schwartz,91,CS,12345,wrong@
+193.0,Tonya Taylor,absent,IT,573.814.1905x84363,wrong@
+194.0,Brittany Miller,51,,732-657-0365x681,
+195.0,Larry Russo,72,CS,837.776.1090x771,
+,John Calhoun,41,IT,301-706-4492x343,
+,Andrew Moore,absent,IT,12345,fordrobert@example.net
+198.0,Shelby Smith,absent,EC,,
+,Hannah Jenkins,,EC,,wrong@
+200.0,Raymond Ramsey,71,,12345,wrong@
+201.0,Cheryl Zuniga,93,,,
+202.0,Adam Harris,,CS,,
+203.0,Mark Fernandez,absent,,497-899-0080x019,shanebrown@example.org
+,Angela Smith,absent,CS,971-515-0461x464,debrasmith@example.org
+205.0,,absent,CS,,
+,Jasmine Moses DVM,absent,IT,451.643.0091x872,kimberly26@example.com
+,Amanda Bradley,,,,
+208.0,Tracey Brown,87,,12345,brownnatalie@example.org
+209.0,Amber Bailey,88,,,wrong@
+210.0,Angel Nelson,,,12345,
+,Cynthia Gonzalez,99,,12345,wrong@
+,Tanya Richard,,CS,,
+213.0,Marissa York,65,,452.272.8128x8247,wrong@
+,Jessica Schmidt,,IT,,wrong@
+215.0,Victoria Rodriguez,absent,,(566)253-3019x1196,wrong@
+216.0,Christopher Parker,63,IT,,harrisdiane@example.com
+,Robert Pena,absent,CS,,wrong@
+,Carolyn Franklin,64,IT,(502)753-2017,wrong@
+219.0,Andrew Page,,IT,,
+,Sylvia Padilla,66,,571-736-6474x75018,
+221.0,Ms. Brittany Melton,86,CS,12345,
+,Craig Smith,28,,001-319-706-5893x58016,jasmine79@example.com
+223.0,Anna Schmidt,absent,CS,12345,mrivera@example.net
+224.0,Brad Klein,,EC,12345,alison60@example.org
+225.0,Benjamin Hines,,EC,220.417.4283x159,john65@example.net
+226.0,Francisco Nguyen,2,IT,12345,terrencesingleton@example.com
+227.0,,absent,EC,748-835-3404,perrybrianna@example.com
+228.0,Michael Smith,absent,,(724)601-4275x17152,
+229.0,Melissa Stephens,,,12345,wrong@
+,Jason Vasquez,,CS,8533326621,mirandagreene@example.net
+,Brian Saunders,absent,IT,12345,
+232.0,Michael Thomas,absent,CS,12345,wrong@
+233.0,Brian Rowland,,CS,12345,
+,Jonathan Park,,CS,771-254-0341x5486,wrong@
+,,92,EC,514.229.2186,wrong@
+236.0,Joshua Bryan,6,IT,(790)937-7889,juliecole@example.net
+237.0,Michael Becker,26,IT,12345,rosejason@example.org
+,John Jones,,,622.933.8459,
+239.0,Terry Brown,,,12345,whitedavid@example.com
+,Juan Welch,,,12345,
+,Sean Roberts,,IT,12345,sarah71@example.org
+242.0,Daniel Lawrence,absent,IT,12345,
+,Andrea Carter,19,EC,001-318-291-5453,jacob23@example.com
+244.0,Cynthia Rodriguez,28,CS,,wrong@
+245.0,Katherine House,absent,CS,001-602-317-4334x7514,wrong@
+246.0,Jason Brown,absent,,3395262023,
+247.0,Andrea Alvarez,86,,(595)441-5718x88820,wrong@
+,Ronald Wright,94,,001-796-427-1592x432,oconnellrichard@example.org
+249.0,Mariah Hernandez,34,IT,,rjohnson@example.org
+,Pamela Hodges,,EC,,wrong@
+251.0,Jack Castillo,95,,12345,wrong@
+,Mary Guerrero,absent,,,
+253.0,Jennifer Henderson,absent,,854-245-9869,nrodriguez@example.com
+,Dustin Roberts,absent,EC,7972241151,nunezjoseph@example.net
+255.0,,absent,IT,12345,vsosa@example.net
+256.0,Diane Martin,absent,CS,,
+257.0,Philip Nielsen,40,,001-883-280-3196x430,
+258.0,Julie Carter,40,,12345,barretthannah@example.com
+,Abigail Parsons,absent,EC,533.388.9253,aliciajohnson@example.com
+,Krystal James,absent,EC,12345,
+261.0,Gail Mclaughlin,74,CS,,
+262.0,Bryan Yang,,,(795)557-3174x0269,wrong@
+263.0,Gabriel Banks,,CS,001-854-514-3978,michele64@example.org
+264.0,Devin Martin,,CS,12345,
+265.0,,27,IT,12345,
+266.0,Cynthia Love,36,,12345,
+267.0,Jeffery Browning,65,CS,(442)432-6690x452,
+268.0,James Hicks,29,,263-269-7833,wrong@
+269.0,Darryl Fisher,,CS,,
+270.0,Matthew Taylor,,,(753)839-5380,david90@example.org
+271.0,Stephanie Goodwin,absent,EC,12345,eacosta@example.org
+,Leah Dixon,,,,richardjennings@example.com
+273.0,Gregory Lambert,,CS,,
+274.0,Samantha Brown,absent,IT,12345,pateltroy@example.org
+,Victoria Cox,absent,IT,491.833.1611x4813,zbrooks@example.net
+276.0,Duane Robles,,IT,12345,wrong@
+,Alexander Cooper,absent,EC,,kathleen14@example.net
+278.0,Erik Callahan,96,CS,2158093881,vasquezlori@example.net
+279.0,Jamie Macias,,,,wrong@
+280.0,Amanda Everett,absent,IT,12345,
+,,,EC,242.283.4116x37977,
+282.0,Lisa Ingram,,EC,12345,jlewis@example.org
+283.0,Michelle West,,CS,898.355.3014x921,martinmark@example.com
+,Joseph Lopez,absent,IT,,wrong@
+285.0,Nicole Vaughn,98,IT,,tina66@example.com
+286.0,,,,8868617437,
+287.0,Miranda Long PhD,19,,(396)680-3740x0126,wrong@
+288.0,,absent,,12345,
+289.0,Caleb Jensen,75,,469-210-4778x269,larsonerin@example.com
+290.0,Rhonda Adams,,CS,,coltonhutchinson@example.net
+291.0,Cassidy Hernandez,absent,EC,,wrong@
+,Jonathan Jackson,54,CS,618-809-2369x711,
+293.0,Carlos Spencer,absent,,,wrong@
+294.0,,,,,ethompson@example.net
+295.0,Julie Evans,absent,CS,,
+296.0,Catherine Hansen,absent,CS,,wrong@
+297.0,Anna Gutierrez,,,12345,
+298.0,Judy Ortiz,absent,IT,,
+,,absent,CS,793-486-1015,qjones@example.com
+300.0,Mrs. Kimberly Wilson,29,,12345,wrong@
+301.0,Timothy Curry,absent,CS,(254)359-6331x35523,wrong@
+302.0,Priscilla Smith,46,,,
+,Kristy Humphrey,23,,12345,robertmyers@example.net
+304.0,Richard Kelley,absent,,,francisjonathan@example.com
+,Michelle Moon,absent,CS,12345,wrong@
+,Nathaniel Conley,55,,932-227-4458x7797,
+,James Buchanan,88,CS,12345,
+308.0,Dana Moran,absent,EC,12345,wrong@
+,Michael Williams,absent,EC,,brittany43@example.net
+,,,CS,(464)908-5902,wrong@
+311.0,Shawn Brown,58,,,
+,Katherine Anderson DVM,,,,
+,Christopher Roberson,83,IT,(481)994-7141x134,
+314.0,Erica Berg,absent,,230-415-4685,aburgess@example.org
+,Sandra Brown,absent,EC,001-799-556-9590x7543,wrong@
+,Brandon Garcia,absent,IT,12345,wrong@
+317.0,Sarah Ross,,CS,12345,jessica64@example.org
+318.0,Justin Smith,absent,,12345,wrong@
+319.0,Erica Bray,,,,berrygary@example.org
